@@ -11,6 +11,8 @@ This document serves as an administrative statement of intent regarding the cust
 
 This repository and all associated IP are created as non-transferable, non-salable assets intended to preserve project integrity for future generations.
 
+**Explicit Scope Clarification:** This notice applies to all project systems, modules, classes, and derivative works within this repository and associated project repositories, including but not limited to Scarab components, Pulltruck classes, Transcontinental data train systems, local data center train components, inner-city data center train components, architecture artifacts, datasets, training materials, and design assets.
+
 ---
 
 ## 2. Custody & Operational Transition
